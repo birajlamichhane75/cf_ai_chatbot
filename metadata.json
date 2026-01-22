@@ -1,0 +1,5 @@
+{
+  "name": "Debate Mate",
+  "description": "A Cloudflare Workers AI powered debate partner that helps you practice argumentation by taking the opposing side of any topic.",
+  "requestFramePermissions": []
+}

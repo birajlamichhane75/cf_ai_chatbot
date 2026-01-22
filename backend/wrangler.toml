@@ -1,0 +1,22 @@
+name = "debate-mate-backend"
+main = "src/index.ts"
+compatibility_date = "2024-04-01"
+
+# Enable Durable Objects
+[durable_objects]
+bindings = [
+  { name = "DEBATE_ROOM", class_name = "DebateRoom" }
+]
+
+# Durable Object Migrations (required when creating new classes)
+[[migrations]]
+tag = "v1"
+new_classes = ["DebateRoom"]
+
+# Enable Workers AI
+[ai]
+binding = "AI"
+
+# Enable Observability (optional but good for students to see logs)
+[observability]
+enabled = true
